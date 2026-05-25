@@ -9,8 +9,8 @@ use Monolog\Level;
 
 final readonly class MonologConfig
 {
-    public const string DEFAULT_CHANNEL = 'argon';
-    public const string DEFAULT_STREAM = 'php://stderr';
+    public const DEFAULT_CHANNEL = 'argon';
+    public const DEFAULT_STREAM = 'php://stderr';
 
     public function __construct(
         public string $channel = self::DEFAULT_CHANNEL,

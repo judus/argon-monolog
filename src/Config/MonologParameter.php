@@ -9,10 +9,10 @@ namespace Maduser\Argon\Monolog\Config;
  */
 final class MonologParameter
 {
-    public const string CHANNEL = 'monolog.channel';
-    public const string STREAM = 'monolog.stream';
-    public const string LEVEL = 'monolog.level';
-    public const string BUBBLE = 'monolog.bubble';
+    public const CHANNEL = 'monolog.channel';
+    public const STREAM = 'monolog.stream';
+    public const LEVEL = 'monolog.level';
+    public const BUBBLE = 'monolog.bubble';
 
     /**
      * @psalm-suppress UnusedConstructor
